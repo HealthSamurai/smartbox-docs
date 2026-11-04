@@ -11,4 +11,3 @@ Aidbox provides pre-configured solution profiles to meet specific regulatory req
 | Solution                                                                                    | Target Audience | Key Regulations                            |
 | ------------------------------------------------------------------------------------------- | --------------- | ------------------------------------------ |
 | [**ONC Certified API (EHR)**](providers-or-onc-health-it-certification-program/README.md)   | EHR Vendors     | ONC Health IT Certification (Cures Update) |
-| [**CMS 0057 F**](CMS-0057-F/README.md)                                                      | Health Plans    | CMS 0057 F                                 |

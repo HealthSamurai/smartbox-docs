@@ -1,1 +1,2 @@
-redirects: {}
+redirects:
+  aidbox-+-fhir-app-portal/developer-sandbox: aidbox-+-fhir-app-portal/tutorials/developer-sandbox.md
