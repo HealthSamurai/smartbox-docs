@@ -21,7 +21,7 @@ This setup has been tested using the next test suite
 
 #### 1. Aidbox is publicly available on the Internet
 
-* Run Aidbox in the cloud [Sandbox](https://aidbox.app/) or
+* Run Aidbox in the cloud [Sandbox](https://portal.health-samurai.io/) or
 * Run [Aidbox on Kubernetes](https://www.health-samurai.io/docs/aidbox/deployment-and-maintenance/deploy-aidbox/run-aidbox-in-kubernetes/) or
 * Run [Aidbox locally](https://www.health-samurai.io/docs/aidbox/getting-started/run-aidbox-locally) and proxy it with tools like ngrok/cloudflared tunnel
 
